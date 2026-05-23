@@ -4,21 +4,18 @@
 
 Email Me 👉 ✉️ sivavelpula45@gmail.com for Collaboration/Projects or Anything Else. 😊😊
 
-🔭 I’m currently working on:
-Building microservices for loan processing at Fannie Mae using Java, Spring Boot, Angular, Kafka, and Oracle DB.
-Implementing circuit breaker, API gateway, saga, and discovery patterns to design resilient and scalable systems.
+🔭 I’m currently working on: Building enterprise-scale microservices for loan processing and financial platforms at Fannie Mae using Java, Spring Boot, Angular, Kafka, Oracle DB, Python, and AWS. Working extensively on scalable distributed systems, event-driven architectures, Spring Cloud patterns, API Gateway, Saga, Circuit Breaker, and Service Discovery to improve resiliency and performance.
 
-🌱 I’m currently learning:
-React, Next.js, TypeScript, AWS (S3, Lambda, Glue, Athena) and exploring Spring Cloud design patterns for distributed systems.
+🌱 I’m currently learning: React, Next.js, TypeScript, Kubernetes, advanced AWS services (S3, Lambda, Glue, Athena, ECS), and modern cloud-native distributed system design patterns.
 
-👯 I’m looking to collaborate on:
-Open-source projects involving Spring Boot microservices, Kafka event-driven architectures, and AWS cloud-native solutions.
+👯 I’m looking to collaborate on: Open-source projects involving Spring Boot microservices, Kafka event-driven systems, backend automation platforms, Python-based scraping/data pipelines, and cloud-native AWS solutions.
 
-🤔 I’m looking for help with:
-Best practices in Kafka consumer optimization, Spring Batch processing, and building robust CI/CD pipelines with Jenkins + Docker + AWS.
+🤔 I’m looking for help with: Advanced Kafka optimization, Spring Batch performance tuning, observability and distributed tracing, Kubernetes deployments, and building production-grade CI/CD pipelines using Jenkins, Docker, GitHub Actions, and AWS.
 
-💬 Ask me about:
-Java, Spring Boot, REST APIs, JPA/Hibernate, Kafka, AWS, SQL/NoSQL, Microservices design patterns, Docker, and CI/CD pipelines.
+💬 Ask me about: Java, Spring Boot, Python, FastAPI, REST APIs, GraphQL, Kafka, AWS, Docker, Kubernetes, SQL/NoSQL databases, Spring Batch, Microservices architecture, CI/CD pipelines, Event-Driven Architectures, scalable backend engineering, and automation platforms.
+
+⚡ Fun fact: I recently worked on a production-style Smart Web Scraper Platform using Python, FastAPI, Playwright, SQLite, APScheduler, and BeautifulSoup with multi-source scraping, scheduler automation, dashboard monitoring, duplicate prevention, logging, and dynamic website scraping support.
+pipelines, Event-Driven Architectures, scalable backend engineering, and automation platforms.
 
 📫 How to reach me:
 ✉️ sivavelpula45@gmail.com
@@ -27,7 +24,6 @@ Java, Spring Boot, REST APIs, JPA/Hibernate, Kafka, AWS, SQL/NoSQL, Microservice
 
 ⚡ Fun fact:
 I love architecting scalable, event-driven systems and debugging complex issues until they’re solved.
-
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=sivakrishna45&theme=radical&no-frame=false&no-bg=true&margin-w=4)
