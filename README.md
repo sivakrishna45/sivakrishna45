@@ -14,6 +14,11 @@ Email Me 👉 ✉️ sivavelpula45@gmail.com for Collaboration/Projects or Anyth
 
 💬 Ask me about: Java, Spring Boot, Python, FastAPI, REST APIs, GraphQL, Kafka, AWS, Docker, Kubernetes, SQL/NoSQL databases, Spring Batch, Microservices architecture, CI/CD pipelines, Event-Driven Architectures, scalable backend engineering, and automation platforms.
 
+🧠 AI/ML & Generative AI Highlights
+- Integrated Generative AI and ML capabilities into loan processing platforms at Fannie Mae using **AWS Bedrock, SageMaker, and Lambda** for intelligent document analysis, risk assessment, and automated decision workflows.
+- Enhanced Smart Web Scraper Platform with **LLM-powered features** including intelligent content classification, dynamic scraping adaptation via prompt engineering, and automated data summarization.
+- Built **AI-driven observability pipelines** with Kafka and ML models for real-time anomaly detection and predictive monitoring in distributed microservices.
+
 ⚡ Fun fact: I recently worked on a production-style Smart Web Scraper Platform using Python, FastAPI, Playwright, SQLite, APScheduler, and BeautifulSoup with multi-source scraping, scheduler automation, dashboard monitoring, duplicate prevention, logging, and dynamic website scraping support.
 pipelines, Event-Driven Architectures, scalable backend engineering, and automation platforms.
 
