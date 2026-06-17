@@ -1,6 +1,6 @@
 💫 Hi 👋, I'm Siva Krishna Velpula
 
-# A passionate Full Stack Java Developer from USA
+# A passionate Software Development Engineer from USA
 
 Email Me 👉 ✉️ sivavelpula45@gmail.com for Collaboration/Projects or Anything Else. 😊😊
 
